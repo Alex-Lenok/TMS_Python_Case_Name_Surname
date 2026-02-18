@@ -1,0 +1,7 @@
+{
+  "services": [
+    {"name": "nginx"},
+    {"name": "redis"},
+    {"name": "mysql"}
+  ]
+}
